@@ -1,0 +1,31 @@
+== demo-dengan-label.mp4 ==
+00:00  Beranda: header, navigasi & hero
+00:10  Navigasi ke daftar mata kuliah (data dari AJAX JSON)
+00:15  Pencarian: ketik kata kunci
+00:26  Filter berdasarkan hari
+00:32  Detail: tombol "Lihat detail" (slideToggle)
+00:40  Formulir: uji kirim kosong (validasi)
+00:45  Formulir: jam selesai sebelum jam mulai
+00:57  Formulir: input valid → simpan
+01:12  Data saya: tersimpan di localStorage
+01:16  Refresh halaman: data tetap ada
+01:20  Hapus data (konfirmasi → OK)
+01:27  AJAX gagal: JSON tidak bisa dimuat (fail)
+01:33  AJAX berhasil: Muat ulang tanpa reload halaman (done)
+01:40  Tampilan mobile (media query)
+
+== demo-bersih.mp4 ==
+00:00  Beranda: header, navigasi & hero
+00:10  Navigasi ke daftar mata kuliah (data dari AJAX JSON)
+00:16  Pencarian: ketik kata kunci
+00:29  Filter berdasarkan hari
+00:35  Detail: tombol "Lihat detail" (slideToggle)
+00:43  Formulir: uji kirim kosong (validasi)
+00:48  Formulir: jam selesai sebelum jam mulai
+01:01  Formulir: input valid → simpan
+01:17  Data saya: tersimpan di localStorage
+01:21  Refresh halaman: data tetap ada
+01:25  Hapus data (konfirmasi → OK)
+01:32  AJAX gagal: JSON tidak bisa dimuat (fail)
+01:37  AJAX berhasil: Muat ulang tanpa reload halaman (done)
+01:44  Tampilan mobile (media query)

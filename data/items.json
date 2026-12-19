@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Pemrograman Web 1",
+    "category": "Senin",
+    "detail": "Dosen A",
+    "extra": "SB.607 • 08:00–09:30",
+    "description": "Materi pengantar dan referensi pembelajaran Pemrograman Web 1."
+  },
+  {
+    "id": 2,
+    "title": "Basis Data",
+    "category": "Selasa",
+    "detail": "Dosen B",
+    "extra": "SB.608 • 09:00–10:30",
+    "description": "Materi pengantar dan referensi pembelajaran Basis Data."
+  },
+  {
+    "id": 3,
+    "title": "Analisis Sistem",
+    "category": "Rabu",
+    "detail": "Dosen C",
+    "extra": "SB.609 • 10:00–11:30",
+    "description": "Materi pengantar dan referensi pembelajaran Analisis Sistem."
+  },
+  {
+    "id": 4,
+    "title": "Manajemen Proyek",
+    "category": "Kamis",
+    "detail": "Dosen A",
+    "extra": "SB.610 • 11:00–12:30",
+    "description": "Materi pengantar dan referensi pembelajaran Manajemen Proyek."
+  },
+  {
+    "id": 5,
+    "title": "Jaringan Komputer",
+    "category": "Jumat",
+    "detail": "Dosen B",
+    "extra": "SB.611 • 12:00–13:30",
+    "description": "Materi pengantar dan referensi pembelajaran Jaringan Komputer."
+  },
+  {
+    "id": 6,
+    "title": "Interaksi Manusia Komputer",
+    "category": "Senin",
+    "detail": "Dosen C",
+    "extra": "SB.612 • 13:00–14:30",
+    "description": "Materi pengantar dan referensi pembelajaran Interaksi Manusia Komputer."
+  }
+]
